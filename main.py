@@ -25,7 +25,12 @@ def main():
     # PermissionError and the run fails. Local kit drivers point
     # MAKEFUN_OUTPUT_DIR at a stand-in folder instead of the mount.
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    os.makedirs(out_dir, exist_ok=True)
+    # The grader's mount already exists and belongs to another user, so
+    # only create the folder when it is missing (local runs); creating
+    # an existing mountpoint can raise PermissionError even with
+    # exist_ok on some filesystems.
+    if not os.path.isdir(out_dir):
+        os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
