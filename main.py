@@ -3,15 +3,15 @@
 
 Writes exactly one home recipe line to entry.txt in the output folder
 (/output in the grader, MAKEFUN_OUTPUT_DIR locally): no trailing
-newline, UTF-8, 198 characters — inside the 1-to-200-character gate.
+newline, UTF-8, 195 characters — inside the 1-to-200-character gate.
 """
 
 import os
 
 LINE = (
-    "Dad's red-braised pork belly: melt a spoon of sugar to amber, "
-    "never stir, braise cubes till glossy and trembling in a steaming, "
-    "varnish-thick sauce — he 'quality-tested' it hourly, so dinner shrank."
+    "Mum's clay-pot chicken rice: render the skin till crackling, "
+    "toast every grain in sizzling golden, gingery fat, steam till the "
+    "bottom crust shatters amber — we negotiated for it like inheritance."
 )
 
 
