@@ -11,14 +11,14 @@ humour, and how specific and doable the trick is.
 
 ## The line
 
-> Dad's red-braised pork belly: melt a spoon of sugar to amber, never stir, braise cubes till glossy and trembling in a steaming, varnish-thick sauce — he 'quality-tested' it hourly, so dinner shrank.
+> Mum's clay-pot chicken rice: render the skin till crackling, toast every grain in sizzling golden, gingery fat, steam till the bottom crust shatters amber — we negotiated for it like inheritance.
 
-198 characters, one line, no trailing newline. The trick is the real
-one behind red-braised pork: sugar melted to amber and left unstirred
-so it colours without crystallising, which is what gives the cubes
-their glossy, varnish-thick coat. The humour grows out of the long
-braise itself — a dad "quality-testing" the pot hourly until dinner
-has quietly shrunk.
+195 characters, one line, no trailing newline. The trick is the real
+one behind clay-pot chicken rice: render the skin first, then toast
+the raw grains in that chicken fat before steaming, so every grain
+carries the flavour and the bottom sets into a shattering amber crust.
+The humour grows out of that crust — the piece everyone negotiates
+for like inheritance.
 
 ## Run it
 
